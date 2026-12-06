@@ -24,7 +24,8 @@ import pandas as pd
 
 # Load serialized model bundle and top20 features
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-RESULTS_DIR = os.path.join(os.path.dirname(BASE_DIR), 'results')
+RESULTS_DIR = os.path.abspath('03_final_dissertation/results')
+# RESULTS_DIR = os.path.join(os.path.dirname(BASE_DIR), 'results')
 MODEL_PATH = os.path.join(RESULTS_DIR, 'saved_models', 'decision_tree_redu.joblib')
 RF_MODEL_PATH = os.path.join(RESULTS_DIR, 'saved_models', 'random_forest_redu.joblib')
 TOP20_PATH = os.path.join(RESULTS_DIR, 'top20_chi2_features.csv')
