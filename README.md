@@ -57,7 +57,7 @@ phishing-url-detection/
 │   ├── 04_latency_vs_accuracy.png      # Pareto efficiency frontier
 │   ├── 05_performance_grouped_bars.png # Metric comparison across all 5 models
 │   └── 06_edge_resource_profiling.png  # Latency, memory size, and training durations
-└── src/
+└── code/
     ├── clean_dataset.py                # Forensic data sanitization and assertion pipeline
     ├── run_final_experiments.py        # Zero-leakage training, benchmarking, and profiling engine
     └── predict_url.py                  # Real-time CLI inference engine for live URLs
@@ -74,8 +74,8 @@ phishing-url-detection/
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/pravinyadav/phishing-url-detection.git
-cd phishing-url-detection
+git clone https://github.com/yadavpravin692-sudo/phis-url-detection.git
+cd phis-url-detection
 ```
 
 ### 3. Create & Activate Virtual Environment
@@ -119,7 +119,7 @@ python src/clean_dataset.py
 ### Step 2: Zero-Leakage Model Training & Benchmarking
 To execute the complete experimental harness across both Full (79 features) and Reduced (20 features) spaces:
 ```bash
-python src/run_final_experiments.py
+python code/run_final_experiments.py
 ```
 * **What this does:**
   1. Enforces an isolated stratified 80:20 train-test split ($N_{train} = 12,293$, $N_{test} = 3,074$).
@@ -136,10 +136,10 @@ Run the autonomous inference engine on any live, unseen URL string:
 
 ```bash
 # Interactive mode (prompts for URL input):
-python src/predict_url.py
+python code/predict_url.py
 
 # Direct CLI argument mode:
-python src/predict_url.py "http://login.microsoft.verify.security.account-update.info/auth"
+python code/predict_url.py "http://login.microsoft.verify.security.account-update.info/auth"
 ```
 
 ---
