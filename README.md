@@ -109,7 +109,7 @@ python -c "import sklearn, pandas, numpy, joblib; print('Environment Verified Su
 ### Step 1: Data Preprocessing & Sanitization (Optional Verification)
 The sanitized dataset is already provided in `data/clean_phishing_benign.csv`. To re-run the automated forensic data cleaning from the raw corpus:
 ```bash
-python src/clean_dataset.py
+python code/clean_dataset.py
 ```
 * **Execution Tasks:** Filters binary classes (`benign` vs `phishing`), imputes structural directory NaNs with `0.0`, bounds infinite division ratios to `0.0`, and validates schema assertions (`assert df.isna().sum().sum() == 0`).
 
