@@ -88,8 +88,7 @@ cd phis-url-detection
 
 * **On Linux / macOS (Bash / Zsh):**
   ```bash
-  python3 -m venv venv
-  source venv/bin/activate
+  python3 -m venv venv source venv/bin/activate
   ```
 
 ### 4. Install Dependencies
