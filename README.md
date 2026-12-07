@@ -100,7 +100,7 @@ pip install -r requirements.txt
 
 Verify that core packages are correctly installed:
 ```bash
-python -c "import sklearn, pandas, numpy, joblib; print('Environment Verified Successfully!')"
+python -c "import sklearn, pandas, numpy, joblib; print('Environment Verified Successfully')"
 ```
 
 ---
