@@ -15,7 +15,11 @@ import numpy as np
 import joblib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELS = os.path.join(ROOT, 'results', 'saved_models')
+MODELS = (
+    os.path.join(ROOT, 'models')
+    if os.path.exists(os.path.join(ROOT, 'models', 'random_forest_redu.joblib'))
+    else os.path.join(ROOT, 'results', 'saved_models')
+)
 
 # Dataset column order of the 20 selected features (as emitted by SelectKBest.get_support).
 FEATURES = ['domain_token_count', 'path_token_count', 'longdomaintokenlen', 'tld', 'charcompvowels',
