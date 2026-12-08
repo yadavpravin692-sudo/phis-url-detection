@@ -142,6 +142,9 @@ python code/predict_url.py "http://login.microsoft.verify.security.account-updat
 ```
 
 ---
+# Test in fast API
+python -m uvicorn api_fastapi:app --host 127.0.0.1 --port 8000 --ws none
+from code folder.
 
 ## 🖥️ Live Demonstration & Sample Outputs
 
